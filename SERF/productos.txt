@@ -1,0 +1,16 @@
+SP001|iPhone 15 Pro|Smartphone|Proveedor Shenzhen|2025-10-25|Creado por ProductoFactory|stock=50
+LP001|HP EliteBook 860|Laptop|Proveedor Shenzhen|2025-10-25|Creado por ProductoFactory|stock=50
+AC001|Teclado Logitech MX Keys|Accesorio|Proveedor Accesorios|2025-10-25|Creado por ProductoFactory|stock=50
+ACTUALIZAR_STOCK|SP001|40
+SP001|Xiaomi 14 Pro|Smartphone|Proveedor Shenzhen|2025-10-25|Creado por ProductoFactory|stock=50
+LP001|Asus ZenBook|Laptop|Proveedor Shenzhen|2025-10-25|Creado por ProductoFactory|stock=50
+Laptop Dell (P001) - Stock: 50 - Precio: 200.0
+Mouse inalámbrico (P002) - Stock: 50 - Precio: 200.0
+ACTUALIZAR_STOCK|P001|45
+Laptop Dell (P001) - Stock: 50 - Precio: 200.0
+Mouse inalámbrico (P002) - Stock: 50 - Precio: 200.0
+ACTUALIZAR_STOCK|P001|45
+Xiaomi 14 Pro (SP001) - Stock: 100 - Precio: 1200.0
+Asus ZenBook (LP001) - Stock: 100 - Precio: 1600.0
+Xiaomi 14 Pro (SP001) - Stock: 100 - Precio: 1200.0
+Asus ZenBook (LP001) - Stock: 100 - Precio: 1600.0

@@ -1,0 +1,42 @@
+<Producto>
+   <Codigo>P001</Codigo>
+   <Nombre>Laptop Dell</Nombre>
+   <Stock>50</Stock>
+</Producto>
+<Producto>
+   <Codigo>P002</Codigo>
+   <Nombre>Mouse inalámbrico</Nombre>
+   <Stock>50</Stock>
+</Producto>
+<ActualizacionStock>
+   <Codigo>P001</Codigo>
+   <NuevoStock>45</NuevoStock>
+</ActualizacionStock>
+<Producto>
+   <Codigo>P001</Codigo>
+   <Nombre>Laptop Dell</Nombre>
+   <Stock>50</Stock>
+</Producto>
+<Producto>
+   <Codigo>P002</Codigo>
+   <Nombre>Mouse inalámbrico</Nombre>
+   <Stock>50</Stock>
+</Producto>
+<ActualizacionStock>
+   <Codigo>P001</Codigo>
+   <NuevoStock>45</NuevoStock>
+</ActualizacionStock>
+<Producto>
+   <Codigo>SP001</Codigo>
+   <Nombre>Samsung Galaxy S24</Nombre>
+   <Stock>50</Stock>
+</Producto>
+<Producto>
+   <Codigo>LP001</Codigo>
+   <Nombre>Lenovo ThinkPad</Nombre>
+   <Stock>50</Stock>
+</Producto>
+<ActualizacionStock>
+   <Codigo>SP001</Codigo>
+   <NuevoStock>100</NuevoStock>
+</ActualizacionStock>
